@@ -75,7 +75,7 @@ Make sure you have installed:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/hospimap.git
+git clone https://github.com/shabrinadzakiyah/hospimap.git
 ```
 
 2. Navigate to the project directory
